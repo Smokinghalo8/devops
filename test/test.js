@@ -12,3 +12,9 @@ describe('First two terms', function() {
       assert.strictEqual(main.fibonacci(1), 1);
     });
 });
+
+describe('Negative Test', function() {
+  it('should return undefinded', function() {
+      assert.strictEqual(main.fibonacci(-1), "undefined");
+    });
+});
